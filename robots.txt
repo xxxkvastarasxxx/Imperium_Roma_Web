@@ -1,21 +1,25 @@
 # robots.txt for https://imperiumroma.com
+#
+# Every crawler, including search engines (Googlebot, Bingbot) and AI assistants
+# (OAI-SearchBot, GPTBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, Claude-User,
+# PerplexityBot, Google-Extended, Applebot), follows this single group.
+# Do not add a bot-specific "User-agent:" group unless that bot must be treated
+# differently: a crawler that finds its own group ignores this one entirely, so
+# the group would have to repeat every rule below.
 User-agent: *
 Allow: /
-Allow: /about/
-Allow: /services/
-Allow: /contact/
-Allow: /authenticity/
-Allow: /bibliotheca/
 
 # /login/ and /domus/ are deliberately NOT blocked: they 301 to
 # https://domus.imperiumroma.com (see .htaccess), and crawlers have to be able
 # to fetch them to see that redirect and drop the old URLs from their index.
 
-# Block policy pages (low value for search)
-Disallow: /policies/
+# /policies/ is deliberately NOT blocked: those pages carry
+# <meta name="robots" content="noindex">, and a crawler must be able to fetch a
+# page to see that tag. Blocking them here would leave the bare URLs indexed.
 
-# Block config and data files
-Disallow: /config/
+# Internal data files are not content. The homepage auction carousel loads
+# auctionItems.json, so it stays fetchable for crawlers that render JavaScript.
+Allow: /assets/data/auctionItems.json
 Disallow: /assets/data/
 
 Sitemap: https://imperiumroma.com/sitemap.xml

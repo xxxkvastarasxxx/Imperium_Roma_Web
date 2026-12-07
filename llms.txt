@@ -1,0 +1,61 @@
+# Imperium Roma
+
+> Imperium Roma is a platform for ancient Roman coins: identification, authentication, market valuation and collection management. It is run by a team of numismatists working in authentication, valuation, identification, restoration and research. Its main product is Domus (https://domus.imperiumroma.com), a free, ad-free online home where collectors of Roman coins catalogue, document and share their collections.
+
+Imperium Roma helps collectors, sellers and newcomers answer four questions about a Roman coin: what is it, is it genuine, what is it worth, and how should I keep and record it. Its services rest on one archive of recorded sales, catalogued coin types and known forgeries. Coins are cited with standard catalogue references (RIC, via OCRE from the American Numismatic Society).
+
+The site is in English, with a full Ukrainian version under https://imperiumroma.com/uk/.
+
+## Domus: the main product
+
+- [Domus](https://domus.imperiumroma.com/): Online collection platform built only for Roman coin collectors. Free to join, ad-free and private by default. Coins stay private until the owner shares them, with visibility set per coin and per collection. Works on phones.
+  - Every coin fully documented: photographs, legends, weight, catalogue references and condition in one record.
+  - Provenance kept with each coin: purchases, auction lots and past owners.
+  - Collection dashboard: totals, coins by era, metal and emperor, collection growth, and spending analytics (total and average spent, price by metal, wishlist cost).
+  - Interactive 3D models of a coin made from the owner's own photographs.
+  - Community identification help and a forum for discussing finds.
+  - Wishlist for coins the collector wants next.
+- [Domus overview and FAQ](https://imperiumroma.com/#domus): Tour, screenshots and common questions about joining Domus.
+
+## Services
+
+- [Services overview](https://imperiumroma.com/services/): Everything Imperium Roma offers, with an FAQ on authentication cost, timing and method.
+- AI coin identification (on the services page): Upload a photo of the obverse (required) and reverse (recommended) to get the ruler, denomination, mint, date, legends and catalogue references in seconds. No account needed. There is a daily usage limit.
+- Expert identification: Send photographs, and the team attributes the issue (emperor, denomination, mint and date) with its catalogue reference.
+- Authenticity check and digital certificate: Photographs from several angles, a weight and edge inspection, then comparison against documented specimens and known forgeries. Most certificates are issued within 24-48 hours of receiving clear obverse and reverse photos. Price is quoted per coin after a free initial consultation.
+- [Certificate verification](https://imperiumroma.com/authenticity/): Anyone can check an Imperium Roma certificate code, free and without an account. The code never expires, so a certificate stays valid after the coin is sold.
+- Market valuation: Median realised prices from recorded auction and private sales, with the method and sources stated so the figure can be checked. A sample report is available on the services page.
+- Data parsing: Structured auction and dealer data gathered from multiple market platforms, delivered in a usable form.
+- Custom requests: Promoting a lot, a bulk valuation of a whole collection, or a research question.
+- [Contact and free consultation](https://imperiumroma.com/contact/): Request authentication, valuation or a quote. Replies within 24 hours.
+
+## Bibliotheca: guides on Roman coins
+
+- [Library index](https://imperiumroma.com/bibliotheca/): All articles on Roman coinage, history and collecting.
+- [How to Identify a Roman Coin in Six Steps](https://imperiumroma.com/bibliotheca/how-to-identify-a-roman-coin/): A repeatable method from metal and weight through the obverse legend to the mint mark.
+- [How to Tell If a Roman Coin Is Real: 9 Checks You Can Do at Home](https://imperiumroma.com/bibliotheca/is-my-roman-coin-real/): Weight, magnetism, edge seams, surface texture and style checks that catch most fakes.
+- [How Much Is a Roman Coin Worth? A Realistic Price Guide](https://imperiumroma.com/bibliotheca/how-much-is-a-roman-coin-worth/): Indicative price bands by denomination and grade, the five factors that set value, and how to check real sold prices.
+- [Grading Roman Coins: From Fine to Mint State](https://imperiumroma.com/bibliotheca/coin-grading-guide/): How ancient coins are graded with descriptive terms rather than the modern 1-70 scale.
+- [Where to Buy Ancient Roman Coins Safely](https://imperiumroma.com/bibliotheca/where-to-buy-roman-coins/): The four places to buy, their fees and risks, how to vet a seller, and listing red flags.
+- [Is It Legal to Buy and Own Ancient Roman Coins?](https://imperiumroma.com/bibliotheca/is-it-legal-to-own-roman-coins/): The 1970 UNESCO Convention, source-country laws, import restrictions and the UK Treasure Act.
+- [Should You Clean an Ancient Roman Coin?](https://imperiumroma.com/bibliotheca/how-to-clean-roman-coins/): Why cleaning usually destroys value, what patina is, and safe first aid.
+- [How to Store Ancient Roman Coins Safely](https://imperiumroma.com/bibliotheca/how-to-store-roman-coins/): Safe holder materials, humidity control and handling.
+- [Reading Coin Legends: A Beginner's Guide](https://imperiumroma.com/bibliotheca/reading-coin-legends/): Decoding IMP, CAES, AVG, TR P and other abbreviations.
+- [Mint Marks & Officinae](https://imperiumroma.com/bibliotheca/mint-marks-and-workshops/): Reading exergue mint marks and workshop numbers.
+- [What Does SC Mean on a Roman Coin?](https://imperiumroma.com/bibliotheca/what-does-sc-mean-on-roman-coins/): Senatus Consulto on bronze coinage, and other common abbreviations.
+- [Aureus vs Denarius: The Coin Hierarchy](https://imperiumroma.com/bibliotheca/aureus-vs-denarius/): Roman denominations and their relative value.
+- [Denarius: The Silver Standard of Rome](https://imperiumroma.com/bibliotheca/denarius-silver-standard/): The denarius from its origins through the empire.
+- [How the Denarius Lost Its Silver](https://imperiumroma.com/bibliotheca/roman-silver-debasement/): Roman debasement from Augustus to the third century.
+- [Why Are Ancient Roman Coins So Cheap?](https://imperiumroma.com/bibliotheca/why-are-roman-coins-so-cheap/): Why genuine Roman coins are plentiful and affordable.
+- [How Were Roman Coins Made?](https://imperiumroma.com/bibliotheca/how-were-roman-coins-made/): Hand-cut dies, cast blanks and the imperial mint.
+- [Imperial Portraiture](https://imperiumroma.com/bibliotheca/roman-portraiture-on-coins/): How emperors used coin portraits to project power.
+
+## About
+
+- [About Imperium Roma](https://imperiumroma.com/about/): The team and the platform's history. Team: Yuri Muravyov (valuation), Igor Sagan (insights), Alex Vasiliev and Oleksandr Kasperovych (authentication), Mike Holubets (identification), Pavlo Ledeniov (restoration), Taras Tymoshenko (leadership).
+- Social: [YouTube](https://www.youtube.com/@imperiumroma), [TikTok](https://www.tiktok.com/@imperiumroma), [Facebook](https://www.facebook.com/profile.php?id=61574871069964)
+
+## Optional
+
+- [Sitemap](https://imperiumroma.com/sitemap.xml): Every public page, in English and Ukrainian.
+- [Privacy policy](https://imperiumroma.com/policies/privacy_policy/), [Terms of use](https://imperiumroma.com/policies/terms_of_use/)

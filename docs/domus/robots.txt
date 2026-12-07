@@ -1,0 +1,33 @@
+# robots.txt for https://domus.imperiumroma.com
+#
+# Copy this file into the Domus app's public/ folder so it is served at
+# https://domus.imperiumroma.com/robots.txt (it is not deployed from this repo).
+#
+# Every crawler, search engines and AI assistants alike, follows this single group.
+User-agent: *
+Allow: /
+
+# Public pages that may be indexed: the home page, the forum and its threads
+# (/forum/, /forum/t/...), public member profiles (/u/...) and /login.
+
+# Signed-in areas: they only redirect a logged-out crawler to /login, so
+# crawling them wastes crawl budget and produces empty "Not Found" pages.
+Disallow: /dashboard
+Disallow: /collection
+Disallow: /wishlist
+Disallow: /profile
+Disallow: /people
+Disallow: /notifications
+Disallow: /settings
+Disallow: /subscription
+Disallow: /forum/moderation
+
+# Account flows: one-time links and forms with nothing to index.
+Disallow: /auth/
+Disallow: /account/
+Disallow: /create-profile
+Disallow: /check-profile
+Disallow: /forgot-password
+Disallow: /reset-password
+
+Sitemap: https://domus.imperiumroma.com/sitemap.xml
